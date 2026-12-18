@@ -2,7 +2,7 @@
 
 ## Installation
 
-1. Download `th06nc-coop-v0.6.1.zip` from this repository and unpack it.
+1. Download `th06nc-coop-v0.6.1.zip` from [Releases](https://github.com/NCast2020/th06nc-coop/releases/latest) and unpack it.
 2. Close the game.
 3. Open the game folder. In Steam: Library → right-click the game → Manage → Browse local files
    (usually `...\Steam\steamapps\common\th06nc`, the folder with `th06nc.exe`).
