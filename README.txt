@@ -15,3 +15,6 @@ Both players must use the same mod version.
 
 Delete `xinput1_4.dll` from the game folder (and `coop.log` and `coop_menu.png` if they are there).
 If you renamed another mod's `xinput1_4.dll`, give it back its name.
+
+
+If you're looking for a player's - get to our discord! https://discord.gg/8d9xsb8uKs
